@@ -4,7 +4,7 @@ Interactive Digital Logic Playground — logic gates, truth tables, K-map solver
 
 ## Live Demo
 
-Coming soon — deployed on Vercel.
+https://sashank-logic-playground.vercel.app/
 
 ## Features
 
